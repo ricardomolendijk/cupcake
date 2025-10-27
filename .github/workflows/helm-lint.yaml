@@ -97,7 +97,7 @@ jobs:
           ls -lh /tmp/*.tgz
 
       - name: Upload chart artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: helm-chart
           path: /tmp/*.tgz
