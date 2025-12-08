@@ -13,7 +13,7 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir --user -r requirements.txt
 
 # Stage 2: Download kubectl
-FROM alpine:3.19 AS kubectl-downloader
+FROM alpine:3.23 AS kubectl-downloader
 
 RUN apk add --no-cache curl && \
     curl -LO "https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl" && \
